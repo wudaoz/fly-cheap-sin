@@ -1,0 +1,109 @@
+{
+ "run": "2026-12-16T1955",
+ "at": "2026-12-16T11:55:55Z",
+ "origin": "SIN",
+ "currency": "SGD",
+ "source": "serpapi",
+ "items": [
+  {
+   "code": "KUL",
+   "city": "Kuala Lumpur",
+   "out": "2026-12-31",
+   "back": "2027-01-06",
+   "google": 119,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  },
+  {
+   "code": "HKT",
+   "city": "Phuket",
+   "out": "2027-01-07",
+   "back": "2027-01-14",
+   "google": 168,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  },
+  {
+   "code": "SGN",
+   "city": "Ho Chi Minh City",
+   "out": "2027-02-18",
+   "back": "2027-02-24",
+   "google": 177,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  },
+  {
+   "code": "BKK",
+   "city": "Bangkok",
+   "out": "2027-01-28",
+   "back": "2027-02-04",
+   "google": 200,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  },
+  {
+   "code": "CEB",
+   "city": "Cebu",
+   "out": "2027-04-01",
+   "back": "2027-04-07",
+   "google": 201,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  },
+  {
+   "code": "DAD",
+   "city": "Da Nang",
+   "out": "2027-01-24",
+   "back": "2027-01-30",
+   "google": 217,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  },
+  {
+   "code": "MNL",
+   "city": "Manila",
+   "out": "2027-02-01",
+   "back": "2027-02-07",
+   "google": 220,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  },
+  {
+   "code": "PQC",
+   "city": "Phu Quoc",
+   "out": "2027-01-11",
+   "back": "2027-01-20",
+   "google": 223,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  },
+  {
+   "code": "HAN",
+   "city": "Hanoi",
+   "out": "2027-02-19",
+   "back": "2027-02-26",
+   "google": 244,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  },
+  {
+   "code": "CAN",
+   "city": "春节去广州",
+   "out": "2027-02-06",
+   "back": "2027-02-11",
+   "google": 426,
+   "trip": null,
+   "agoda": null,
+   "tripAlert": null
+  }
+ ]
+}
