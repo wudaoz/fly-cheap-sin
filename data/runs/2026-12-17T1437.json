@@ -1,0 +1,10 @@
+{
+ "run": "2026-12-17T1437",
+ "at": "2026-12-17T06:37:36Z",
+ "origin": "SIN",
+ "status": "partial",
+ "sources": [
+  "google(serpapi)"
+ ],
+ "note": "explore 2027-01 empty; explore 2027-03 empty; europe explore failed/empty; CAN: no price"
+}
