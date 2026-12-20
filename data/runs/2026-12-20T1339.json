@@ -1,0 +1,10 @@
+{
+ "run": "2026-12-20T1339",
+ "at": "2026-12-20T05:39:21Z",
+ "origin": "SIN",
+ "status": "ok",
+ "sources": [
+  "google(serpapi)"
+ ],
+ "note": "5 months + Europe 43 cities + CAN via SerpApi"
+}
