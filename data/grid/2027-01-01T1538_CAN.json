@@ -1,0 +1,16 @@
+{
+ "run": "2027-01-01T1538",
+ "at": "2027-01-01T07:38:45Z",
+ "dest": "CAN",
+ "window": "CNY 2027 (Feb 6)",
+ "insight": "",
+ "source": "serpapi-flights",
+ "cells": [
+  [
+   "Feb 6",
+   "Feb 11",
+   330
+  ]
+ ],
+ "priceHistory": null
+}
